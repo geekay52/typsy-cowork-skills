@@ -1,0 +1,10 @@
+{
+  "name": "ppt-master",
+  "version": "7.1.0",
+  "description": "Generate natively editable PPTX decks from documents, PDFs, web pages or notes (Cowork build: fewer icon sets, no sound effects).",
+  "author": {
+    "name": "Hugo He"
+  },
+  "homepage": "https://github.com/hugohe3/ppt-master",
+  "license": "MIT"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "ai-slop-detector",
+  "version": "1.0.0",
+  "description": "Write without AI slop, or check a draft for it: 120 patterns in 9 categories.",
+  "author": {
+    "name": "FeedHive"
+  },
+  "homepage": "https://github.com/FeedHive/ai-slop-detector",
+  "license": "See upstream"
+}

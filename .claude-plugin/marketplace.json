@@ -1,0 +1,44 @@
+{
+  "name": "typsy-cowork-skills",
+  "owner": {
+    "name": "Typsy Product"
+  },
+  "metadata": {
+    "description": "Third-party skills packaged for Claude Cowork."
+  },
+  "plugins": [
+    {
+      "name": "ai-slop-detector",
+      "source": "./plugins/ai-slop-detector",
+      "description": "Write without AI slop, or check a draft for it: 120 patterns in 9 categories.",
+      "version": "1.0.0",
+      "author": {
+        "name": "FeedHive"
+      },
+      "homepage": "https://github.com/FeedHive/ai-slop-detector",
+      "license": "See upstream"
+    },
+    {
+      "name": "archify",
+      "source": "./plugins/archify",
+      "description": "Validated interactive HTML diagrams and one-page explainers from ideas, plans, Mermaid or code, plus PR diagrams.",
+      "version": "3.3.5",
+      "author": {
+        "name": "tt-a1i"
+      },
+      "homepage": "https://github.com/tt-a1i/archify",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "ppt-master",
+      "source": "./plugins/ppt-master",
+      "description": "Generate natively editable PPTX decks from documents, PDFs, web pages or notes (Cowork build: fewer icon sets, no sound effects).",
+      "version": "7.1.0",
+      "author": {
+        "name": "Hugo He"
+      },
+      "homepage": "https://github.com/hugohe3/ppt-master",
+      "license": "MIT"
+    }
+  ]
+}

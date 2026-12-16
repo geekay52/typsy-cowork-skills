@@ -1,0 +1,10 @@
+{
+  "name": "archify",
+  "version": "3.3.5",
+  "description": "Validated interactive HTML diagrams and one-page explainers from ideas, plans, Mermaid or code, plus PR diagrams.",
+  "author": {
+    "name": "tt-a1i"
+  },
+  "homepage": "https://github.com/tt-a1i/archify",
+  "license": "Apache-2.0"
+}
